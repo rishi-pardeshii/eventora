@@ -2,7 +2,12 @@
 
 Eventora is a MERN application for discovering events and managing registrations. Attendees can search by title, check the price and available seats, and request a booking using an emailed one-time password (OTP). Organizers review requests and record payment status from an admin dashboard.
 
-**A verified request is still pending.** The server reserves a seat when an admin approves the booking. Cancelling a confirmed booking releases the seat.
+**A verified request is still pending.** The server reserves a seat when an admin approves the booking. Cancelling a confirmed booking releases the seat.</br>
+
+https://github.com/user-attachments/assets/cc4d7882-6344-42d9-8e4f-76591f0110f5
+
+
+
 
 ## Features
 
