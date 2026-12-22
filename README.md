@@ -101,15 +101,10 @@ Run `npm run build --prefix client` to check the frontend production build. The 
 - Email verification depends on working Gmail credentials. Check the server logs if a code does not arrive.
 - The client uses a fixed API URL of `http://localhost:5000/api`. Update [the Axios configuration](client/src/utils/axios.js) if the API host or port changes.
 
-<!--
 ## Code0 usage experience
 
-Confirm which activities involved Code0 before publishing this section. For each, describe the suggestion, what you kept or changed, and how you checked it.
+I used Code0 during development in three ways.
 
-- Connecting the React search field to the case-insensitive Express title filter.
-- Separating account verification codes from booking codes in the OTP model.
-- Debugging the Express booking route by matching controller exports to route handlers.
-- Checking seat counts when admins approve bookings and attendees cancel them.
-
-Include one example of where Code0 saved time and one suggestion that needed manual correction.
--->
+1. **Debugging** — I used Code0 to help identify and fix bugs as I worked on Eventora.
+2. **Generating demo data** — I used Code0 to generate [server/seed.js](server/seed.js). The script creates users, events and bookings so I can demonstrate both dashboards without entering each record by hand.
+3. **Writing repetitive code** — When several parts of the app followed the same pattern, I used Code0 to generate the repeated code and reduce manual typing.
